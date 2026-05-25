@@ -1,0 +1,1 @@
+Designed a personalized book recommendation engine using collaborative filtering and cosine similarity algorithms. Implemented user-based and item-based recommendation techniques to generate accurate Top-10 book suggestions from large-scale datasets efficiently.
